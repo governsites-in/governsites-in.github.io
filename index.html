@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharat Sarkar Web Directory</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for Dark Mode and Custom Font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        // Custom colors for the dark theme
+                        'primary-dark': '#111827', // Gray 900
+                        'secondary-dark': '#1F2937', // Gray 800
+                        'accent-blue': '#3B82F6', // Blue 500
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Set Inter font as default and ensure smooth scrolling */
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar for a dark theme look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1F2937;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4B5563;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #6B7280;
+        }
+    </style>
+</head>
+<body class="bg-primary-dark text-gray-100 min-h-screen">
+
+    <!-- Header & Search -->
+    <header class="sticky top-0 z-10 bg-secondary-dark shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <h1 class="text-3xl font-extrabold text-accent-blue tracking-tight mb-2">
+                🇮🇳 Government of India Web Directory
+            </h1>
+            <p class="text-gray-400 mb-6">A categorized and searchable list of key Indian Government websites and portals.</p>
+
+            <!-- Search Input -->
+            <input type="text" id="searchInput" onkeyup="filterLinks()" placeholder="Search by Ministry or Service name..."
+                class="w-full p-3 bg-gray-700 text-white border border-gray-600 rounded-lg focus:ring-accent-blue focus:border-accent-blue transition duration-300">
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8" id="linksContainer">
+
+        <!-- Section: Apex Bodies & Information -->
+        <h2 class="text-2xl font-bold text-gray-200 border-b-2 border-accent-blue/50 pb-2 mb-6 mt-8">
+            1. Apex Bodies & Governance
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="president vice prime minister pmo">
+                <a href="https://www.pmindia.gov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">Prime Minister's Office (PMO)</h3>
+                    <p class="text-gray-400">Official website of the Prime Minister of India.</p>
+                </a>
+            </div>
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="parliament lok sabha rajya sabha">
+                <a href="https://sansad.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">Parliament of India (Sansad)</h3>
+                    <p class="text-gray-400">Information on Lok Sabha and Rajya Sabha proceedings.</p>
+                </a>
+            </div>
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="pib press information bureau news media">
+                <a href="https://www.pib.gov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">Press Information Bureau (PIB)</h3>
+                    <p class="text-gray-400">The official communication arm of the Government of India.</p>
+                </a>
+            </div>
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="niti aayog policy planning think tank">
+                <a href="https://niti.gov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">NITI Aayog</h3>
+                    <p class="text-gray-400">Government of India's premier public policy think tank.</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- Section: Core Digital Platforms -->
+        <h2 class="text-2xl font-bold text-gray-200 border-b-2 border-accent-blue/50 pb-2 mb-6 mt-12">
+            2. Core Digital & Citizen Services
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="national portal services info india">
+                <a href="https://india.gov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">National Portal of India</h3>
+                    <p class="text-gray-400">Single window access to information and services.</p>
+                </a>
+            </div>
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="myscheme schemes benefits eligibility">
+                <a href="https://www.myscheme.gov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">myScheme</h3>
+                    <p class="text-gray-400">Find government schemes based on your eligibility.</p>
+                </a>
+            </div>
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="mygov citizen engagement discuss ideas">
+                <a href="https://mygov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">MyGov</h3>
+                    <p class="text-gray-400">Platform for citizen engagement and participation in governance.</p>
+                </a>
+            </div>
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="digilocker documents certificates secure">
+                <a href="https://digilocker.gov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">DigiLocker</h3>
+                    <p class="text-gray-400">Digital document wallet and verification service.</p>
+                </a>
+            </div>
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="aadhaar uidai enrollment card services">
+                <a href="https://uidai.gov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">UIDAI (Aadhaar)</h3>
+                    <p class="text-gray-400">Unique Identification Authority of India official site.</p>
+                </a>
+            </div>
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="data gov india open government platform">
+                <a href="https://data.gov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">Open Government Data (OGD)</h3>
+                    <p class="text-gray-400">Access datasets published by various ministries.</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- Section: Major Ministries -->
+        <h2 class="text-2xl font-bold text-gray-200 border-b-2 border-accent-blue/50 pb-2 mb-6 mt-12">
+            3. Key Union Ministries
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="finance budget revenue tax custom">
+                <a href="https://finmin.nic.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">Ministry of Finance</h3>
+                    <p class="text-gray-400">Deals with budget, economic policy, and financial services.</p>
+                </a>
+            </div>
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="home mha security border police law order">
+                <a href="https://www.mha.gov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">Ministry of Home Affairs (MHA)</h3>
+                    <p class="text-gray-400">Handles internal security and domestic policy.</p>
+                </a>
+            </div>
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="health family welfare mohfw medical services">
+                <a href="https://mohfw.gov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">Ministry of Health & Family Welfare</h3>
+                    <p class="text-gray-400">Policy and programs related to health services.</p>
+                </a>
+            </div>
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="education moe learning school university">
+                <a href="https://www.education.gov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">Ministry of Education</h3>
+                    <p class="text-gray-400">Responsible for policy on education at all levels.</p>
+                </a>
+            </div>
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="commerce industry trade export import">
+                <a href="https://www.commerce.gov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">Ministry of Commerce & Industry</h3>
+                    <p class="text-gray-400">Manages trade, commerce, and industrial development.</p>
+                </a>
+            </div>
+            <div class="link-card bg-secondary-dark p-6 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:scale-[1.02]" data-keywords="tourism incredible india travel promotion">
+                <a href="https://tourism.gov.in/" target="_blank" class="block">
+                    <h3 class="text-xl font-semibold text-accent-blue mb-2">Ministry of Tourism</h3>
+                    <p class="text-gray-400">Promoting and developing tourism in India (Incredible India).</p>
+                </a>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-16 py-8 border-t border-gray-700 bg-secondary-dark/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-500">
+            <p>Data sourced from official Government of India public resources and directories (e.g., igod.gov.in). All links open in a new tab.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Filtering/Search -->
+    <script>
+        /**
+         * Filters the list of links based on the text entered in the search bar.
+         */
+        function filterLinks() {
+            const input = document.getElementById('searchInput');
+            const filter = input.value.toUpperCase();
+            const container = document.getElementById('linksContainer');
+            const cards = container.getElementsByClassName('link-card');
+
+            // Iterate through all link cards and hide those that don't match the search query
+            for (let i = 0; i < cards.length; i++) {
+                const card = cards[i];
+                // Check against the title/name and the hidden keywords
+                const titleText = card.querySelector('h3').textContent || card.querySelector('h3').innerText;
+                const keywordText = card.getAttribute('data-keywords') || "";
+                
+                const searchString = (titleText + " " + keywordText).toUpperCase();
+
+                if (searchString.includes(filter)) {
+                    card.style.display = ""; // Show the card
+                } else {
+                    card.style.display = "none"; // Hide the card
+                }
+            }
+
+            // Optional: Hide/Show Section Headers if all cards within them are hidden
+            const sections = container.querySelectorAll('h2');
+            sections.forEach(header => {
+                let nextElement = header.nextElementSibling;
+                let allHidden = true;
+
+                while (nextElement && !nextElement.tagName.toUpperCase().startsWith('H')) {
+                    if (nextElement.classList.contains('grid')) {
+                        const innerCards = nextElement.querySelectorAll('.link-card');
+                        let visibleCount = 0;
+                        innerCards.forEach(card => {
+                            if (card.style.display !== "none") {
+                                visibleCount++;
+                            }
+                        });
+                        if (visibleCount > 0) {
+                            allHidden = false;
+                        }
+                    }
+                    nextElement = nextElement.nextElementSibling;
+                }
+
+                if (filter.length > 0 && allHidden) {
+                    header.style.display = "none";
+                } else {
+                    header.style.display = "";
+                }
+            });
+        }
+    </script>
+</body>
+</html>
